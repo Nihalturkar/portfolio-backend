@@ -37,6 +37,12 @@ app.use('/api/contact', require('./routes/contact'));
 app.use('/api/site-content', require('./routes/siteContent'));
 app.use('/api/upload', require('./routes/upload'));
 
+// Serve frontend
+app.use(express.static(path.join(__dirname, 'public')));
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
+
 // Error handling middleware
 app.use((err, req, res, next) => {
   console.error(err.stack);
