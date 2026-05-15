@@ -1,0 +1,183 @@
+[
+  {
+    "_id": "696b7da1f3e466837c809593",
+    "title": "Mooxy - Video Course & Support App",
+    "description": "A comprehensive mobile application suite built with React Native, including a video course platform with seat booking, a real-time chat support system, and an admin management dashboard. Features real-time notifications, payment integration, and handles 1000+ active users with optimized API handling and scalable architecture.",
+    "technologies": [
+      "React Native",
+      "JavaScript",
+      "Node.js",
+      "Firebase",
+      "REST API"
+    ],
+    "liveUrl": "https://www.linkedin.com/in/nihal-turkar-79055422a/",
+    "githubUrl": "https://github.com/Nihalturkar",
+    "category": "mobile",
+    "featured": true,
+    "order": 1,
+    "createdAt": "2026-01-17T12:16:33.855Z",
+    "updatedAt": "2026-05-15T09:30:32.709Z",
+    "__v": 0
+  },
+  {
+    "_id": "6989953e884e936390ede90b",
+    "title": "PCB Design Maker",
+    "description": "PCB Design Maker is a desktop-based schematic and PCB layout designing application built using JavaScript and Electron.js. The tool allows users to create electronic circuit diagrams and convert them into PCB board layouts using an intuitive drag-and-drop interface and a rich component library.\n\nThe application provides features like component placement, wire connections, zoom and pan controls, and real-time board visualization, making the PCB design process simple for students, hobbyists, and engineers.\n\nIt focuses on simplifying complex PCB designing workflows into an easy-to-use graphical experience while maintaining professional-level design capabilities.",
+    "technologies": [
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "Electron.js"
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "category": "web",
+    "featured": true,
+    "order": 2,
+    "createdAt": "2026-02-09T08:05:18.597Z",
+    "updatedAt": "2026-05-15T09:07:00.643Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcbe",
+    "title": "Mooxy Application",
+    "description": "A production-grade Android application with 100K+ downloads on Google Play Store. Built with React Native, featuring Firebase Crashlytics for crash monitoring, real-time analytics, push notifications, and continuous UI/UX improvements for a seamless user experience.",
+    "technologies": [
+      "React Native",
+      "Redux",
+      "RTK Query",
+      "Firebase Analytics",
+      "Firebase Crashlytics",
+      "Node.js",
+      "MongoDB"
+    ],
+    "liveUrl": "https://play.google.com/store/apps/details?id=com.mooxy&hl=en_IN",
+    "githubUrl": "",
+    "category": "mobile",
+    "featured": true,
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.174Z",
+    "updatedAt": "2026-05-15T09:34:16.145Z",
+    "image": "/uploads/1778837654125-803139131.png"
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcbf",
+    "title": "Task Management System",
+    "description": "Real-time task management mobile app for internal team operations. Features role-based access for Team Leads, Members, and Managers with live task tracking, assignment, and verification using Socket.IO for instant updates.",
+    "technologies": [
+      "React Native",
+      "Node.js",
+      "MongoDB",
+      "Socket.IO",
+      "RTK Query",
+      "Redux"
+    ],
+    "category": "mobile",
+    "featured": true,
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.174Z",
+    "updatedAt": "2026-05-15T09:30:48.180Z",
+    "githubUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcc0",
+    "title": "Mooxy Booking System",
+    "description": "Course seat booking application with real-time seat availability tracking, booking confirmation, payment integration, and automated notifications. Users can browse courses, select seats, and complete bookings seamlessly.",
+    "technologies": [
+      "React Native",
+      "Node.js",
+      "MongoDB",
+      "REST API",
+      "Push Notifications"
+    ],
+    "category": "mobile",
+    "featured": false,
+    "order": 3,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.174Z",
+    "updatedAt": "2026-05-15T09:31:10.059Z",
+    "githubUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcc1",
+    "title": "HRM System",
+    "description": "Human Resource Management system for managing employee records, attendance tracking, leave management, payroll processing, and performance reviews. Features a clean dashboard with role-based access for HR admins and employees.",
+    "technologies": [
+      "React Native",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "Redux",
+      "REST API"
+    ],
+    "category": "mobile",
+    "featured": true,
+    "order": 4,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.174Z",
+    "updatedAt": "2026-05-15T09:25:24.174Z"
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcc2",
+    "title": "BetterWash Website",
+    "description": "A modern, responsive website for a laundry and cleaning service business. Features service listing, pricing plans, online booking system, customer testimonials, and a contact form with location map integration.",
+    "technologies": [
+      "React",
+      "JavaScript",
+      "CSS3",
+      "Node.js",
+      "Responsive Design"
+    ],
+    "category": "web",
+    "featured": true,
+    "order": 5,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.175Z",
+    "updatedAt": "2026-05-15T09:31:48.819Z",
+    "githubUrl": "",
+    "liveUrl": ""
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcc3",
+    "title": "ResearchHub Website",
+    "description": "An academic research platform website enabling researchers to publish, discover, and collaborate on research papers. Features search and filtering, user profiles, paper submissions, and a clean reading interface.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "Tailwind CSS"
+    ],
+    "category": "web",
+    "featured": false,
+    "order": 6,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.175Z",
+    "updatedAt": "2026-05-15T09:25:24.175Z"
+  },
+  {
+    "_id": "6a06e684807f91408ac2fcc4",
+    "title": "Finance Management System",
+    "description": "Native Android finance management app for tracking income, expenses, budgets, and generating financial reports. Features category-wise expense tracking, monthly summaries, data visualization with charts, and local data storage.",
+    "technologies": [
+      "Android",
+      "Kotlin",
+      "Room DB",
+      "MVVM",
+      "Material Design",
+      "MPAndroidChart"
+    ],
+    "category": "android",
+    "featured": true,
+    "order": 7,
+    "__v": 0,
+    "createdAt": "2026-05-15T09:25:24.175Z",
+    "updatedAt": "2026-05-15T09:31:30.283Z",
+    "githubUrl": "",
+    "liveUrl": ""
+  }
+]

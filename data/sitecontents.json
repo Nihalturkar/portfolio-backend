@@ -1,0 +1,114 @@
+[
+  {
+    "_id": "6a0305844a53abe4877f555e",
+    "navbar": {
+      "logo": "NT",
+      "ctaText": "Let's Talk",
+      "ctaEmail": "",
+      "mobileFooterText": "Let's create something amazing together"
+    },
+    "about": {
+      "features": [
+        {
+          "title": "Cross-Platform Apps",
+          "description": "Building production-ready Android & iOS apps with React Native",
+          "icon": "mobile",
+          "_id": "6a0305844a53abe4877f555f"
+        },
+        {
+          "title": "Modern Web Development",
+          "description": "Crafting responsive, high-performance websites with React & Next.js",
+          "icon": "code",
+          "_id": "6a0305844a53abe4877f5560"
+        },
+        {
+          "title": "Problem Solver",
+          "description": "Strong debugging skills and a solution-first approach to every challenge",
+          "icon": "lightbulb",
+          "_id": "6a0305844a53abe4877f5561"
+        },
+        {
+          "title": "Industry Ready",
+          "description": "Real-world experience delivering projects with teams",
+          "icon": "rocket",
+          "_id": "6a0305844a53abe4877f5562"
+        }
+      ],
+      "sectionTitle": [
+        "Crafting",
+        "Digital",
+        "Experiences"
+      ]
+    },
+    "skills": {
+      "stats": [
+        {
+          "number": "15+",
+          "label": "Technologies",
+          "_id": "6a0305844a53abe4877f5563"
+        },
+        {
+          "number": "4",
+          "label": "Specializations",
+          "_id": "6a0305844a53abe4877f5564"
+        },
+        {
+          "number": "100%",
+          "label": "Passion",
+          "_id": "6a0305844a53abe4877f5565"
+        }
+      ],
+      "sectionTitle": [
+        "Technologies I",
+        "Work With"
+      ]
+    },
+    "experience": {
+      "stats": [
+        {
+          "number": "2+",
+          "label": "Years of Experience",
+          "_id": "6a0305844a53abe4877f5566"
+        },
+        {
+          "number": "2",
+          "label": "Companies Worked",
+          "_id": "6a0305844a53abe4877f5567"
+        },
+        {
+          "number": "10+",
+          "label": "Projects Delivered",
+          "_id": "6a0305844a53abe4877f5568"
+        },
+        {
+          "number": "1",
+          "label": "Degree Earned",
+          "_id": "6a0305844a53abe4877f5569"
+        }
+      ],
+      "sectionTitle": [
+        "My Journey",
+        "So Far"
+      ]
+    },
+    "contact": {
+      "sectionTitle": [
+        "Let's Work",
+        "Together"
+      ],
+      "introHeading": "Get in Touch",
+      "introText": "Got a project idea or need a skilled mobile developer? I'm always excited to take on new challenges. Drop me a message and let's build something great together!",
+      "ctaHeading": "Have a project in mind?",
+      "ctaText": "Let's discuss how we can work together to bring your ideas to life.",
+      "socialHeading": "Follow Me"
+    },
+    "footer": {
+      "tagline": "Building high-performance mobile apps that users love.",
+      "madeWithText": "Designed & Built by Nihal Turkar",
+      "copyright": "All rights reserved"
+    },
+    "createdAt": "2026-05-12T10:48:36.615Z",
+    "updatedAt": "2026-05-15T09:07:00.647Z",
+    "__v": 0
+  }
+]

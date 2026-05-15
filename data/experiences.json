@@ -1,0 +1,49 @@
+[
+  {
+    "_id": "6a030b004cb5c8ecb8e44005",
+    "company": "Mobile Guru Advance Tech Pvt Ltd",
+    "position": "React Native Developer",
+    "description": "Developed and maintained mobile applications with focus on performance and user experience.",
+    "responsibilities": [
+      "Worked on Mooxy Support Android App and Mooxy Video Course",
+      "Developed Task Management System to streamline internal operations",
+      "Built Course Seat Booking App with real-time seat tracking and booking system",
+      "Designed and developed Admin App for user, content, and analytics management",
+      "Implemented Chat Support App with real-time messaging and notifications",
+      "Improved application performance by 30%",
+      "Reduced API response time and enhanced data handling efficiency",
+      "Handled 1000+ active users with scalable architecture",
+      "Integrated multiple REST APIs and ensured seamless functionality",
+      "Collaborated with cross-functional teams in agile environment"
+    ],
+    "startDate": "2024-11-01T00:00:00.000Z",
+    "current": true,
+    "location": "Bhopal, Madhya Pradesh",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.633Z",
+    "updatedAt": "2026-05-12T11:12:00.633Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e44006",
+    "company": "Satya Kabir E-solutions Pvt. Ltd.",
+    "position": "React Native Trainee",
+    "description": "Worked on real-world mobile applications with structured architecture and API integrations.",
+    "responsibilities": [
+      "Worked on Mooxy Support Android App and Mooxy Video Course",
+      "Improved performance by 30%",
+      "Reduced API response time significantly",
+      "Handled 1000+ active users",
+      "Implemented new features and optimized app performance",
+      "Integrated APIs and collaborated with cross-functional teams"
+    ],
+    "startDate": "2024-04-01T00:00:00.000Z",
+    "endDate": "2024-10-31T00:00:00.000Z",
+    "current": false,
+    "location": "Bhopal, Madhya Pradesh",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.633Z",
+    "updatedAt": "2026-05-12T11:12:00.633Z"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "6a030b004cb5c8ecb8e44008",
+    "institution": "Technocrats Institute of Technology, Bhopal",
+    "degree": "Bachelor of Technology",
+    "field": "Electronics and Communication",
+    "startDate": "2019-07-01T00:00:00.000Z",
+    "endDate": "2023-06-30T00:00:00.000Z",
+    "current": false,
+    "gpa": "9.16/10",
+    "description": "Focused on electronics, communication systems, and software development fundamentals.",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.644Z",
+    "updatedAt": "2026-05-12T11:12:00.644Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e44009",
+    "institution": "Paradise Hr. Sec. School, Amla (Betul), Madhya Pradesh",
+    "degree": "12th (Higher Secondary)",
+    "field": "Mathematics",
+    "startDate": "2018-06-01T00:00:00.000Z",
+    "endDate": "2019-05-31T00:00:00.000Z",
+    "current": false,
+    "gpa": "83.89%",
+    "description": "Completed higher secondary education with focus on Mathematics.",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.644Z",
+    "updatedAt": "2026-05-12T11:12:00.644Z"
+  }
+]

@@ -1,0 +1,156 @@
+[
+  {
+    "_id": "6a030b004cb5c8ecb8e43ff4",
+    "name": "Android",
+    "category": "mobile",
+    "proficiency": 95,
+    "icon": "android",
+    "order": 1,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.577Z",
+    "updatedAt": "2026-05-12T11:12:00.577Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ff5",
+    "name": "Kotlin",
+    "category": "mobile",
+    "proficiency": 90,
+    "icon": "kotlin",
+    "order": 2,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.579Z",
+    "updatedAt": "2026-05-12T11:12:00.579Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ff7",
+    "name": "React Native",
+    "category": "mobile",
+    "proficiency": 75,
+    "icon": "react native",
+    "order": 4,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.579Z",
+    "updatedAt": "2026-05-12T11:12:00.579Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ff8",
+    "name": "React",
+    "category": "frontend",
+    "proficiency": 92,
+    "icon": "react",
+    "order": 5,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.579Z",
+    "updatedAt": "2026-05-12T11:12:00.579Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ff9",
+    "name": "JavaScript",
+    "category": "frontend",
+    "proficiency": 90,
+    "icon": "javascript",
+    "order": 6,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.580Z",
+    "updatedAt": "2026-05-12T11:12:00.580Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ffa",
+    "name": "TypeScript",
+    "category": "frontend",
+    "proficiency": 85,
+    "icon": "typescript",
+    "order": 7,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.580Z",
+    "updatedAt": "2026-05-12T11:12:00.580Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ffb",
+    "name": "HTML5",
+    "category": "frontend",
+    "proficiency": 95,
+    "icon": "html5",
+    "order": 8,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.580Z",
+    "updatedAt": "2026-05-12T11:12:00.580Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ffc",
+    "name": "CSS3",
+    "category": "frontend",
+    "proficiency": 90,
+    "icon": "css",
+    "order": 9,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.580Z",
+    "updatedAt": "2026-05-12T11:12:00.580Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ffd",
+    "name": "Node.js",
+    "category": "backend",
+    "proficiency": 80,
+    "icon": "node.js",
+    "order": 10,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.580Z",
+    "updatedAt": "2026-05-12T11:12:00.580Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43ffe",
+    "name": "Express",
+    "category": "backend",
+    "proficiency": 75,
+    "icon": "express",
+    "order": 11,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.581Z",
+    "updatedAt": "2026-05-12T11:12:00.581Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e43fff",
+    "name": "Firebase",
+    "category": "backend",
+    "proficiency": 85,
+    "icon": "firebase",
+    "order": 12,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.581Z",
+    "updatedAt": "2026-05-12T11:12:00.581Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e44000",
+    "name": "MongoDB",
+    "category": "backend",
+    "proficiency": 78,
+    "icon": "mongodb",
+    "order": 13,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.581Z",
+    "updatedAt": "2026-05-12T11:12:00.581Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e44001",
+    "name": "Git",
+    "category": "tools",
+    "proficiency": 88,
+    "icon": "git",
+    "order": 14,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.581Z",
+    "updatedAt": "2026-05-12T11:12:00.581Z"
+  },
+  {
+    "_id": "6a030b004cb5c8ecb8e44002",
+    "name": "Tailwind CSS",
+    "category": "tools",
+    "proficiency": 82,
+    "icon": "tailwind",
+    "order": 15,
+    "__v": 0,
+    "createdAt": "2026-05-12T11:12:00.581Z",
+    "updatedAt": "2026-05-12T11:12:00.581Z"
+  }
+]

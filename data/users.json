@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "696b78bee474784bcb6c0113",
+    "username": "demon",
+    "email": "demon12@gmail.com",
+    "password": "$2a$10$Ovz2uDyqmsUMR26LuZlEJOjfOjAXFoYrD7.wNCWNNPt4p6QVWHINq",
+    "role": "admin",
+    "createdAt": "2026-01-17T11:55:42.510Z",
+    "updatedAt": "2026-05-15T10:11:12.150Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a0303914ea2eafe072eb9e7",
+    "username": "Marvel",
+    "email": "marvel123@gmail.com",
+    "password": "$2a$10$Ovz2uDyqmsUMR26LuZlEJOjfOjAXFoYrD7.wNCWNNPt4p6QVWHINq",
+    "role": "admin",
+    "createdAt": "2026-05-12T10:40:17.648Z",
+    "updatedAt": "2026-05-15T10:11:12.152Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "69899264884e936390ede8eb",
+    "name": "Nihal Turkar",
+    "title": "React Native & Android Developer",
+    "bio": "Passionate mobile and web developer with 2+ years of experience building high-performance React Native and Android applications. Skilled in crafting seamless user experiences, integrating REST APIs, and delivering scalable solutions. I have worked on 10+ production apps handling 1000+ active users, always striving for clean code and efficient architecture.",
+    "email": "nihalturkar533@gmail.com",
+    "phone": "7489623334",
+    "location": "Bhopal , India",
+    "resume": "",
+    "social": {
+      "github": "https://github.com/Nihalturkar",
+      "linkedin": "https://www.linkedin.com/in/nihal-turkar-79055422a/",
+      "twitter": "",
+      "instagram": ""
+    },
+    "createdAt": "2026-02-09T07:53:08.914Z",
+    "updatedAt": "2026-05-15T09:11:46.678Z",
+    "__v": 0,
+    "stats": {
+      "yearsExperience": "2+",
+      "projectsCompleted": "10+",
+      "platforms": "3"
+    },
+    "typedStrings": [
+      "React Native Developer",
+      "Android App Developer",
+      "Mobile App Specialist",
+      "Frontend Engineer",
+      "Full Stack Developer"
+    ],
+    "profilePic": "/uploads/1778836300638-269262285.jpeg"
+  }
+]
